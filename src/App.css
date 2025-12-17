@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background: #e5ddd5;
+}
+
+/* App layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 300px;
+  background: #075e54;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  padding: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-bottom: 1px solid #128c7e;
+}
+
+.chat-item {
+  display: flex;
+  padding: 15px 20px;
+  align-items: center;
+  cursor: pointer;
+  border-bottom: 1px solid #128c7e;
+  transition: background 0.2s;
+}
+
+.chat-item:hover,
+.chat-item.active {
+  background: #128c7e;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Chat window */
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #ece5dd;
+}
+
+/* Chat header */
+.chat-header {
+  padding: 15px 20px;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Messages */
+.chat-body {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Message bubbles */
+.bubble {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  word-wrap: break-word;
+  font-size: 0.95rem;
+}
+
+.sent {
+  background: #dcf8c6;
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+}
+
+.received {
+  background: white;
+  align-self: flex-start;
+  border-bottom-left-radius: 5px;
+}
+
+/* Chat input */
+.chat-footer {
+  padding: 10px 20px;
+  background: #f0f0f0;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.chat-footer button {
+  background: #075e54;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* Login screen */
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 250px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.login button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #075e54;
+  color: white;
+  cursor: pointer;
+}
